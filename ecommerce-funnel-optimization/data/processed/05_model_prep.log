@@ -1,0 +1,20 @@
+16:27:22 | model_prep           | INFO     | --- Starting Phase 5: Model Preparation ---
+16:27:22 | model_prep           | INFO     | Numeric features: ['view_count', 'total_interactions', 'tenure_days', 'historical_abandon_rate']
+16:27:22 | model_prep           | INFO     | Categorical features: ['gender']
+16:27:22 | model_prep           | INFO     | Saved train size: (787, 5), test size: (197, 5)
+16:27:22 | model_prep           | INFO     | --- Phase 5: Model Preparation Complete ---
+16:29:52 | model_prep           | INFO     | --- Starting Phase 5: Model Preparation ---
+16:29:52 | model_prep           | INFO     | Numeric features: ['view_count', 'cart_additions', 'tenure_days']
+16:29:52 | model_prep           | INFO     | Categorical features: ['gender']
+16:29:52 | model_prep           | INFO     | Saved train size: (787, 4), test size: (197, 4)
+16:29:52 | model_prep           | INFO     | --- Phase 5: Model Preparation Complete ---
+16:33:55 | model_prep           | INFO     | --- Starting Phase 5: Model Preparation ---
+16:33:55 | model_prep           | INFO     | Numeric features: ['view_count', 'cart_additions', 'tenure_days']
+16:33:55 | model_prep           | INFO     | Categorical features: ['gender']
+16:33:55 | model_prep           | INFO     | Saved train size: (787, 4), test size: (197, 4)
+16:33:55 | model_prep           | INFO     | --- Phase 5: Model Preparation Complete ---
+16:39:15 | model_prep           | INFO     | --- Starting Phase 5: Model Preparation ---
+16:39:15 | model_prep           | INFO     | Numeric features: ['view_count', 'cart_additions', 'time_to_cart_mins', 'price', 'tenure_days', 'hist_cart_count', 'hist_purchase_count', 'hist_conversion_rate']
+16:39:15 | model_prep           | INFO     | Categorical features: ['category', 'gender']
+16:39:15 | model_prep           | INFO     | Saved train size: (787, 10), test size: (197, 10)
+16:39:15 | model_prep           | INFO     | --- Phase 5: Model Preparation Complete ---

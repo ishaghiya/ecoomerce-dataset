@@ -1,0 +1,24 @@
+16:27:23 | model_evaluation     | INFO     | --- Starting Phase 8: Model Evaluation ---
+16:27:23 | model_evaluation     | INFO     | [Logistic Regression] AUC: 1.0000 | F1: 1.0000 | Recall: 1.0000
+16:27:23 | model_evaluation     | INFO     | [Decision Tree] AUC: 1.0000 | F1: 1.0000 | Recall: 1.0000
+16:27:23 | model_evaluation     | INFO     | [Random Forest] AUC: 1.0000 | F1: 0.9964 | Recall: 0.9928
+16:27:23 | model_evaluation     | INFO     | [XGBoost] AUC: 1.0000 | F1: 0.9964 | Recall: 0.9928
+16:27:23 | model_evaluation     | INFO     | --- Phase 8: Model Evaluation Complete ---
+16:29:52 | model_evaluation     | INFO     | --- Starting Phase 8: Model Evaluation ---
+16:29:52 | model_evaluation     | INFO     | [Logistic Regression] AUC: 0.5068 | F1: 0.5447 | Recall: 0.4604
+16:29:52 | model_evaluation     | INFO     | [Decision Tree] AUC: 0.5158 | F1: 0.5167 | Recall: 0.3885
+16:29:52 | model_evaluation     | INFO     | [Random Forest] AUC: 0.5321 | F1: 0.6894 | Recall: 0.6547
+16:29:52 | model_evaluation     | INFO     | [XGBoost] AUC: 0.5407 | F1: 0.5948 | Recall: 0.4964
+16:29:52 | model_evaluation     | INFO     | --- Phase 8: Model Evaluation Complete ---
+16:33:55 | model_evaluation     | INFO     | --- Starting Phase 8: Model Evaluation ---
+16:33:55 | model_evaluation     | INFO     | [Logistic Regression] AUC: 0.5068 | F1: 0.5447 | Recall: 0.4604
+16:33:55 | model_evaluation     | INFO     | [Decision Tree] AUC: 0.5158 | F1: 0.5167 | Recall: 0.3885
+16:33:55 | model_evaluation     | INFO     | [Random Forest] AUC: 0.5321 | F1: 0.6894 | Recall: 0.6547
+16:33:55 | model_evaluation     | INFO     | [XGBoost] AUC: 0.5407 | F1: 0.5948 | Recall: 0.4964
+16:33:55 | model_evaluation     | INFO     | --- Phase 8: Model Evaluation Complete ---
+16:39:16 | model_evaluation     | INFO     | --- Starting Phase 8: Model Evaluation ---
+16:39:16 | model_evaluation     | INFO     | [Logistic Regression] AUC: 0.5557 | F1: 0.6423 | Recall: 0.5683
+16:39:16 | model_evaluation     | INFO     | [Decision Tree] AUC: 0.4811 | F1: 0.3750 | Recall: 0.2590
+16:39:16 | model_evaluation     | INFO     | [Random Forest] AUC: 0.5660 | F1: 0.7857 | Recall: 0.8705
+16:39:16 | model_evaluation     | INFO     | [XGBoost] AUC: 0.5656 | F1: 0.7185 | Recall: 0.6978
+16:39:16 | model_evaluation     | INFO     | --- Phase 8: Model Evaluation Complete ---

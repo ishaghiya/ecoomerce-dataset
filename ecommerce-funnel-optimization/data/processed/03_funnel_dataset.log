@@ -1,0 +1,25 @@
+16:26:28 | funnel_dataset       | INFO     | --- Starting Phase 3: Funnel Dataset Construction ---
+16:26:28 | funnel_dataset       | INFO     | Building user-product funnel...
+16:26:28 | funnel_dataset       | INFO     | Funnel shape after filtering for cart users: (984, 9)
+16:26:28 | funnel_dataset       | INFO     | Abandonment rate: 70.73%
+16:26:28 | funnel_dataset       | INFO     | --- Phase 3: Funnel Dataset Complete ---
+16:27:20 | funnel_dataset       | INFO     | --- Starting Phase 3: Funnel Dataset Construction ---
+16:27:20 | funnel_dataset       | INFO     | Building user-product funnel...
+16:27:20 | funnel_dataset       | INFO     | Funnel shape after filtering for cart users: (984, 9)
+16:27:20 | funnel_dataset       | INFO     | Abandonment rate: 70.73%
+16:27:20 | funnel_dataset       | INFO     | --- Phase 3: Funnel Dataset Complete ---
+16:29:50 | funnel_dataset       | INFO     | --- Starting Phase 3: Funnel Dataset Construction ---
+16:29:50 | funnel_dataset       | INFO     | Building user-product funnel...
+16:29:50 | funnel_dataset       | INFO     | Funnel shape after filtering for cart users: (984, 9)
+16:29:50 | funnel_dataset       | INFO     | Abandonment rate: 70.73%
+16:29:50 | funnel_dataset       | INFO     | --- Phase 3: Funnel Dataset Complete ---
+16:33:53 | funnel_dataset       | INFO     | --- Starting Phase 3: Funnel Dataset Construction ---
+16:33:53 | funnel_dataset       | INFO     | Building user-product funnel...
+16:33:53 | funnel_dataset       | INFO     | Funnel shape after filtering for cart users: (984, 9)
+16:33:53 | funnel_dataset       | INFO     | Abandonment rate: 70.73%
+16:33:53 | funnel_dataset       | INFO     | --- Phase 3: Funnel Dataset Complete ---
+16:39:12 | funnel_dataset       | INFO     | --- Starting Phase 3: Funnel Dataset Construction ---
+16:39:12 | funnel_dataset       | INFO     | Building user-product funnel...
+16:39:12 | funnel_dataset       | INFO     | Funnel shape after filtering for cart users: (984, 9)
+16:39:12 | funnel_dataset       | INFO     | Abandonment rate: 70.73%
+16:39:12 | funnel_dataset       | INFO     | --- Phase 3: Funnel Dataset Complete ---

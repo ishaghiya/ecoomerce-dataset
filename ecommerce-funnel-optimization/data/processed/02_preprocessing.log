@@ -1,0 +1,35 @@
+16:26:28 | preprocessing        | INFO     | --- Starting Phase 2: Preprocessing ---
+16:26:28 | preprocessing        | INFO     | Cleaning events dataset...
+16:26:28 | preprocessing        | WARNING  | Dropped 390 events due to invalid event types.
+16:26:28 | preprocessing        | INFO     | Cleaning users and calculating tenure...
+16:26:28 | preprocessing        | INFO     | Saved cleaned_events.csv (4612 rows)
+16:26:28 | preprocessing        | INFO     | Saved cleaned_users.csv (1000 rows)
+16:26:28 | preprocessing        | INFO     | --- Phase 2: Preprocessing Complete ---
+16:27:20 | preprocessing        | INFO     | --- Starting Phase 2: Preprocessing ---
+16:27:20 | preprocessing        | INFO     | Cleaning events dataset...
+16:27:20 | preprocessing        | WARNING  | Dropped 390 events due to invalid event types.
+16:27:20 | preprocessing        | INFO     | Cleaning users and calculating tenure...
+16:27:20 | preprocessing        | INFO     | Saved cleaned_events.csv (4612 rows)
+16:27:20 | preprocessing        | INFO     | Saved cleaned_users.csv (1000 rows)
+16:27:20 | preprocessing        | INFO     | --- Phase 2: Preprocessing Complete ---
+16:29:50 | preprocessing        | INFO     | --- Starting Phase 2: Preprocessing ---
+16:29:50 | preprocessing        | INFO     | Cleaning events dataset...
+16:29:50 | preprocessing        | WARNING  | Dropped 390 events due to invalid event types.
+16:29:50 | preprocessing        | INFO     | Cleaning users and calculating tenure...
+16:29:50 | preprocessing        | INFO     | Saved cleaned_events.csv (4612 rows)
+16:29:50 | preprocessing        | INFO     | Saved cleaned_users.csv (1000 rows)
+16:29:50 | preprocessing        | INFO     | --- Phase 2: Preprocessing Complete ---
+16:33:53 | preprocessing        | INFO     | --- Starting Phase 2: Preprocessing ---
+16:33:53 | preprocessing        | INFO     | Cleaning events dataset...
+16:33:53 | preprocessing        | WARNING  | Dropped 390 events due to invalid event types.
+16:33:53 | preprocessing        | INFO     | Cleaning users and calculating tenure...
+16:33:53 | preprocessing        | INFO     | Saved cleaned_events.csv (4612 rows)
+16:33:53 | preprocessing        | INFO     | Saved cleaned_users.csv (1000 rows)
+16:33:53 | preprocessing        | INFO     | --- Phase 2: Preprocessing Complete ---
+16:39:12 | preprocessing        | INFO     | --- Starting Phase 2: Preprocessing ---
+16:39:12 | preprocessing        | INFO     | Cleaning events dataset...
+16:39:12 | preprocessing        | WARNING  | Dropped 390 events due to invalid event types.
+16:39:12 | preprocessing        | INFO     | Cleaning users and calculating tenure...
+16:39:12 | preprocessing        | INFO     | Saved cleaned_events.csv (4612 rows)
+16:39:12 | preprocessing        | INFO     | Saved cleaned_users.csv (1000 rows)
+16:39:12 | preprocessing        | INFO     | --- Phase 2: Preprocessing Complete ---

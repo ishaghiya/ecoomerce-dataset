@@ -1,0 +1,17 @@
+Feature,Importance
+category_Sports,0.094428994
+category_Home,0.085962966
+category_Electronics,0.07922643
+gender_F,0.07254452
+category_Beauty,0.07235759
+tenure_days,0.06620817
+price,0.06575257
+hist_cart_count,0.06510872
+hist_purchase_count,0.06420113
+time_to_cart_mins,0.063587755
+gender_M,0.06255525
+category_Clothing,0.05935705
+hist_conversion_rate,0.05789009
+view_count,0.045721963
+gender_Other,0.045096807
+cart_additions,0.0
